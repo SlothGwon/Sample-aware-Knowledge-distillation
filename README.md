@@ -2,8 +2,10 @@
 
 ## Abstract
 
-The github of **Monocular Camera-Based Multi-Scale 3D Object Detection by Transferring Sample-Aware Knowledge**.
+Official implementation of **Monocular Camera-Based Multi-Scale 3D Object Detection by Transferring Sample-Aware Knowledge**.
 
+
+## Main framework
 ![main framework_v3 3](https://github.com/user-attachments/assets/11d4776a-c9c4-49dd-acb8-a688bb014bb9)
 
 
@@ -21,4 +23,4 @@ KITTI Test dataset
 
 
 
-code will be available soon.
+Code will be available soon.
