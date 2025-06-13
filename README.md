@@ -13,13 +13,15 @@ Official implementation of **Monocular Camera-Based Multi-Scale 3D Object Detect
 
 KITTI Validation dataset
 
-![Table3_new](https://github.com/user-attachments/assets/35f5516d-2ce3-4b56-b377-42ba26dba1a8)
+![Table3_new](https://github.com/user-attachments/assets/c1002dc1-3c68-46e9-80dd-d8d7e44d50ac)
+
 
 
 
 KITTI Test dataset
 
-![Table4_new](https://github.com/user-attachments/assets/f6c88c6f-04b5-48fe-b569-ec61caca734f)
+![Table4_new](https://github.com/user-attachments/assets/a4c35f23-4132-44fd-bef6-1c284afd09e1)
+
 
 
 
