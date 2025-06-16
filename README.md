@@ -6,7 +6,8 @@ Official implementation of **Monocular Camera-Based Multi-Scale 3D Object Detect
 
 
 ## Main framework
-![main framework_v3 3](https://github.com/user-attachments/assets/11d4776a-c9c4-49dd-acb8-a688bb014bb9)
+![main framework_v3 3](https://github.com/user-attachments/assets/1ee59b25-c2e7-40d8-ad19-1b43eb2ad525)
+
 
 
 ## Table
