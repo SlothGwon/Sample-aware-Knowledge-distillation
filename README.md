@@ -20,7 +20,6 @@ KITTI Validation dataset
 
 KITTI Test dataset
 
-![Uploading Table2.png…]()
 <img width="3384" height="2525" alt="Table3" src="https://github.com/user-attachments/assets/164f71b0-a495-4947-b724-5b29228d3cc5" />
 
 
